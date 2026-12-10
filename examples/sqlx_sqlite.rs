@@ -38,7 +38,8 @@
 //! ```
 
 use nulid::Nulid;
-use sqlx::{Row, SqlitePool, sqlite::SqlitePoolOptions};
+use sqlx::sqlite::SqlitePoolOptions;
+use sqlx::{Row, SqlitePool};
 
 #[derive(Debug, sqlx::FromRow)]
 #[allow(dead_code)]

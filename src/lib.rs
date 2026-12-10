@@ -42,10 +42,8 @@ pub use generator::{
     WithNodeId,
 };
 pub use nulid::Nulid;
-
 #[cfg(feature = "derive")]
 pub use nulid_derive::Id;
-
 #[cfg(feature = "macros")]
 pub use nulid_macros::nulid;
 

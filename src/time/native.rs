@@ -1,9 +1,11 @@
 //! Native (non-WASM) time implementation using quanta for true nanosecond precision.
 
-use crate::{Error, Result};
-use quanta::Clock;
 use std::sync::OnceLock;
 use std::time::{SystemTime, UNIX_EPOCH};
+
+use quanta::Clock;
+
+use crate::{Error, Result};
 
 /// Initialization data for the clock.
 /// Stores the base wall-clock time and the corresponding quanta clock reading.

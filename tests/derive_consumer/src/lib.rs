@@ -9,8 +9,9 @@ pub struct OrderId(Nulid);
 
 #[cfg(test)]
 mod tests {
-    use crate::OrderId;
     use nulid::Nulid;
+
+    use crate::OrderId;
 
     #[test]
     fn serde_impls_follow_nulids_features() {

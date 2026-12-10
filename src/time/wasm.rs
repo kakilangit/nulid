@@ -1,8 +1,10 @@
 //! WASM time implementation using web-time for browser compatibility.
 
-use crate::{Error, Result};
 use std::sync::OnceLock;
+
 use web_time::{Instant, SystemTime, UNIX_EPOCH};
+
+use crate::{Error, Result};
 
 /// Initialization data for the WASM clock.
 struct WasmClockBase {

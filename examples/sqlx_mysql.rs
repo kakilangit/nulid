@@ -44,7 +44,8 @@
 //! ```
 
 use nulid::Nulid;
-use sqlx::{MySqlPool, Row, mysql::MySqlPoolOptions};
+use sqlx::mysql::MySqlPoolOptions;
+use sqlx::{MySqlPool, Row};
 
 #[derive(Debug, sqlx::FromRow)]
 #[allow(dead_code)]

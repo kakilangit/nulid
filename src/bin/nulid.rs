@@ -4,13 +4,11 @@ use core::fmt::Write;
 use std::io::{self, BufRead};
 use std::process;
 
-use nulid::Nulid;
-
-#[cfg(feature = "uuid")]
-use uuid::Uuid;
-
 #[cfg(feature = "jiff")]
 use jiff::Timestamp;
+use nulid::Nulid;
+#[cfg(feature = "uuid")]
+use uuid::Uuid;
 
 #[allow(clippy::too_many_lines)]
 fn main() {

@@ -1,6 +1,5 @@
 //! Core NULID type with 128-bit layout (68-bit timestamp + 60-bit random).
 
-use crate::{Error, Result};
 use core::cmp::Ordering;
 use core::fmt;
 use core::str::FromStr;
@@ -8,6 +7,7 @@ use core::time::Duration;
 
 // Platform-specific time types
 use crate::time::{SystemTime, UNIX_EPOCH};
+use crate::{Error, Result};
 
 /// A NULID (Nanosecond-Precision Universally Lexicographically Sortable Identifier).
 ///
