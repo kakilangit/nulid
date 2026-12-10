@@ -3,9 +3,11 @@
 //! This module provides implementations for encoding and decoding NULIDs
 //! as `PostgreSQL` UUID types using the `postgres-types` crate.
 
-use crate::Nulid;
 use core::error::Error as StdError;
+
 use postgres_types::{FromSql, IsNull, ToSql, Type, accepts, to_sql_checked};
+
+use crate::Nulid;
 
 impl<'a> FromSql<'a> for Nulid {
     fn from_sql(_ty: &Type, raw: &'a [u8]) -> Result<Self, Box<dyn StdError + Sync + Send>> {
@@ -40,8 +42,9 @@ impl ToSql for Nulid {
 
 #[cfg(test)]
 mod tests {
-    use super::*;
     use postgres_types::{FromSql, ToSql, Type};
+
+    use super::*;
 
     #[test]
     fn test_to_sql() {

@@ -23,9 +23,11 @@
 //! # }
 //! ```
 
-use crate::Nulid;
 use core::str::FromStr;
+
 use serde::{Deserialize, Deserializer, Serialize, Serializer};
+
+use crate::Nulid;
 
 impl Serialize for Nulid {
     /// Serializes the NULID.

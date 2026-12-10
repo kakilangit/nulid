@@ -1,9 +1,10 @@
 //! Integration tests for the Id derive macro.
 
 use core::str::FromStr;
-use nulid::{Id, Nulid};
 use std::collections::HashSet;
 use std::time::SystemTime;
+
+use nulid::{Id, Nulid};
 
 #[derive(Id)]
 struct UserId(Nulid);
@@ -727,8 +728,9 @@ mod serde_tests {
 
 #[cfg(feature = "uuid")]
 mod uuid_tests {
-    use super::*;
     use uuid::Uuid;
+
+    use super::*;
 
     #[test]
     fn test_uuid_to_uuid() {
@@ -769,8 +771,9 @@ mod uuid_tests {
 
 #[cfg(feature = "sqlx")]
 mod sqlx_tests {
-    use super::*;
     use sqlx::{Type, TypeInfo};
+
+    use super::*;
 
     #[test]
     fn test_sqlx_type_info() {
@@ -787,9 +790,10 @@ mod sqlx_tests {
 
 #[cfg(feature = "postgres-types")]
 mod postgres_types_tests {
-    use super::*;
     use bytes::BytesMut;
     use postgres_types::{FromSql, ToSql, Type as PgType};
+
+    use super::*;
 
     #[test]
     fn test_postgres_roundtrip() {

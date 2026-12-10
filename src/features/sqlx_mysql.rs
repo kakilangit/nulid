@@ -31,12 +31,13 @@
 //! }
 //! ```
 
-use crate::Nulid;
 use sqlx_core::decode::Decode;
 use sqlx_core::encode::{Encode, IsNull};
 use sqlx_core::error::BoxDynError;
 use sqlx_core::types::Type;
 use sqlx_mysql::{MySql, MySqlTypeInfo, MySqlValueRef};
+
+use crate::Nulid;
 
 impl Type<MySql> for Nulid {
     fn type_info() -> MySqlTypeInfo {

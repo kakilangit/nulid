@@ -17,15 +17,13 @@ mod wasm;
 #[cfg(not(feature = "wasm"))]
 pub use std::time::{SystemTime, UNIX_EPOCH};
 
-#[cfg(feature = "wasm")]
-pub use web_time::{SystemTime, UNIX_EPOCH};
-
 // Re-export now_nanos from the appropriate platform module
 #[cfg(not(feature = "wasm"))]
 pub use native::now_nanos;
-
 #[cfg(feature = "wasm")]
 pub use wasm::now_nanos;
+#[cfg(feature = "wasm")]
+pub use web_time::{SystemTime, UNIX_EPOCH};
 
 /// Converts nanoseconds since Unix epoch to `SystemTime`.
 ///

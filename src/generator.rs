@@ -18,9 +18,10 @@
 //! - `Rng` trait for injectable random source
 //! - `NodeId` trait for optional distributed node ID
 
-use crate::{Error, Nulid, Result};
 use std::sync::Mutex;
 use std::sync::atomic::{AtomicU64, Ordering};
+
+use crate::{Error, Nulid, Result};
 
 // ============================================================================
 // Clock Trait and Implementations
@@ -678,10 +679,11 @@ pub type DistributedGenerator = Generator<SystemClock, CryptoRng, WithNodeId>;
 
 #[cfg(test)]
 mod tests {
-    use super::*;
     use core::time::Duration;
     use std::sync::Arc;
     use std::thread;
+
+    use super::*;
 
     #[test]
     fn test_new_generator() {

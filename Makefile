@@ -41,10 +41,15 @@ RUST_VERSION := $(shell grep 'rust-version = ' Cargo.toml | head -1 | sed 's/.*r
 UUID_FEATURES := sqlx-postgres-uuid,postgres-types,rkyv,jiff,macros,serde,derive,cli
 BYTEA_FEATURES := sqlx-postgres-bytea,postgres-types,rkyv,jiff,macros,serde,derive,cli
 
+# rustfmt.toml uses unstable options and needs nightly, pinned by date here, in
+# rustfmt.toml and in the CI workflow. Bump all three together.
+RUSTFMT_TOOLCHAIN := nightly-2026-12-04
+
 .PHONY: install-rust
 install-rust: ## Install Rust toolchain with required components
 	rustup toolchain install $(RUST_VERSION)
 	rustup component add rustfmt clippy --toolchain $(RUST_VERSION)
+	rustup toolchain install $(RUSTFMT_TOOLCHAIN) --profile minimal --component rustfmt
 
 .PHONY: check
 check: ## Run cargo check on all workspace members (both sqlx storage mappings)
@@ -52,12 +57,12 @@ check: ## Run cargo check on all workspace members (both sqlx storage mappings)
 	cargo +$(RUST_VERSION) check -p nulid --features $(BYTEA_FEATURES)
 
 .PHONY: fmt
-fmt: ## Format all code
-	cargo +$(RUST_VERSION) fmt --all
+fmt: ## Format all code (pinned nightly)
+	cargo +$(RUSTFMT_TOOLCHAIN) fmt --all
 
 .PHONY: fmt-check
 fmt-check: ## Check code formatting
-	cargo +$(RUST_VERSION) fmt --all --check
+	cargo +$(RUSTFMT_TOOLCHAIN) fmt --all --check
 
 .PHONY: clippy
 clippy: ## Run clippy lints (both sqlx storage mappings)

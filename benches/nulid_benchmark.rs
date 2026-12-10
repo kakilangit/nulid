@@ -3,10 +3,11 @@
 #![allow(clippy::collapsible_if)]
 
 use core::hint::black_box;
-use criterion::{Criterion, Throughput, criterion_group, criterion_main};
-use nulid::{Generator, Nulid};
 use std::sync::Arc;
 use std::time::SystemTime;
+
+use criterion::{Criterion, Throughput, criterion_group, criterion_main};
+use nulid::{Generator, Nulid};
 
 /// Benchmark basic NULID generation
 fn bench_generation(c: &mut Criterion) {

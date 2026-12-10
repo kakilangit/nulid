@@ -7,9 +7,10 @@
 #![allow(clippy::similar_names)]
 
 use core::time::Duration;
-use nulid::Generator;
 use std::sync::Arc;
 use std::thread;
+
+use nulid::Generator;
 
 #[allow(clippy::too_many_lines)]
 fn main() -> Result<(), Box<dyn core::error::Error>> {

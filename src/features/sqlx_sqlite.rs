@@ -31,12 +31,13 @@
 //! }
 //! ```
 
-use crate::Nulid;
 use sqlx_core::decode::Decode;
 use sqlx_core::encode::{Encode, IsNull};
 use sqlx_core::error::BoxDynError;
 use sqlx_core::types::Type;
 use sqlx_sqlite::{Sqlite, SqliteArgumentsBuffer, SqliteTypeInfo, SqliteValueRef};
+
+use crate::Nulid;
 
 impl Type<Sqlite> for Nulid {
     fn type_info() -> SqliteTypeInfo {
