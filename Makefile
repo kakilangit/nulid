@@ -142,7 +142,7 @@ clean: ## Clean build artifacts
 	cargo clean
 
 .PHONY: ci
-ci: fmt-check clippy test test-doc bench-test examples ## Run all CI checks
+ci: fmt-check check clippy test test-doc bench-test examples ## Run all CI checks
 
 .PHONY: pre-commit
 pre-commit: fmt clippy test ## Run pre-commit checks
