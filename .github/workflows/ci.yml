@@ -17,7 +17,7 @@ on:
 jobs:
   ci:
     name: Rust
-    uses: kakilangit/spaeti/.github/workflows/reusable-rust-ci.yml@v0.8.0
+    uses: kakilangit/spaeti/.github/workflows/reusable-rust-ci.yml@v0.8.1
     with:
       # spaeti can run this gate on several platforms; nulid targets Linux
       # amd64 only, so it asks for exactly that one.

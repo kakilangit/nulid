@@ -25,7 +25,7 @@ permissions:
 jobs:
   release:
     name: Release
-    uses: kakilangit/spaeti/.github/workflows/reusable-rust-release.yml@v0.8.0
+    uses: kakilangit/spaeti/.github/workflows/reusable-rust-release.yml@v0.8.1
     with:
       runner: '["ubuntu-latest"]'
       toolchain: "1.100"
