@@ -52,7 +52,7 @@ Add this to your `Cargo.toml`:
 <!-- x-release-please-start-version -->
 ```toml
 [dependencies]
-nulid = "0.13.0"
+nulid = "0.14.0"
 ```
 <!-- x-release-please-end -->
 
@@ -69,19 +69,19 @@ cargo install nulid --features cli
 <!-- x-release-please-start-version -->
 ```toml
 [dependencies]
-nulid = { version = "0.13.0", features = ["uuid"] }        # UUID conversion
-nulid = { version = "0.13.0", features = ["sqlx-postgres-uuid"] }    # PostgreSQL: stored as UUID
-nulid = { version = "0.13.0", features = ["sqlx-postgres-bytea"] }   # PostgreSQL: stored as 16-byte BYTEA
-nulid = { version = "0.13.0", features = ["sqlx"] }        # All databases (PostgreSQL, SQLite, MySQL)
-nulid = { version = "0.13.0", features = ["derive"] }      # Id derive macro
-nulid = { version = "0.13.0", features = ["macros"] }      # nulid!() macro
-nulid = { version = "0.13.0", features = ["serde"] }       # Serialization
-nulid = { version = "0.13.0", features = ["sqlx-sqlite"] }   # SQLite only
-nulid = { version = "0.13.0", features = ["sqlx-mysql"] }    # MySQL/MariaDB only
-nulid = { version = "0.13.0", features = ["postgres-types"] } # PostgreSQL types
-nulid = { version = "0.13.0", features = ["rkyv"] }        # Zero-copy serialization
-nulid = { version = "0.13.0", features = ["jiff"] }        # Timestamp support
-nulid = { version = "0.13.0", features = ["wasm"] }        # WebAssembly support
+nulid = { version = "0.14.0", features = ["uuid"] }        # UUID conversion
+nulid = { version = "0.14.0", features = ["sqlx-postgres-uuid"] }    # PostgreSQL: stored as UUID
+nulid = { version = "0.14.0", features = ["sqlx-postgres-bytea"] }   # PostgreSQL: stored as 16-byte BYTEA
+nulid = { version = "0.14.0", features = ["sqlx"] }        # All databases (PostgreSQL, SQLite, MySQL)
+nulid = { version = "0.14.0", features = ["derive"] }      # Id derive macro
+nulid = { version = "0.14.0", features = ["macros"] }      # nulid!() macro
+nulid = { version = "0.14.0", features = ["serde"] }       # Serialization
+nulid = { version = "0.14.0", features = ["sqlx-sqlite"] }   # SQLite only
+nulid = { version = "0.14.0", features = ["sqlx-mysql"] }    # MySQL/MariaDB only
+nulid = { version = "0.14.0", features = ["postgres-types"] } # PostgreSQL types
+nulid = { version = "0.14.0", features = ["rkyv"] }        # Zero-copy serialization
+nulid = { version = "0.14.0", features = ["jiff"] }        # Timestamp support
+nulid = { version = "0.14.0", features = ["wasm"] }        # WebAssembly support
 ```
 <!-- x-release-please-end -->
 
@@ -428,7 +428,7 @@ With the optional `wasm` feature, NULID works in browser and WebAssembly environ
 <!-- x-release-please-start-version -->
 ```toml
 [dependencies]
-nulid = { version = "0.13.0", features = ["wasm"] }
+nulid = { version = "0.14.0", features = ["wasm"] }
 ```
 <!-- x-release-please-end -->
 
@@ -933,25 +933,25 @@ Examples:
 ```toml
 # With serde (supports JSON, TOML, MessagePack, Bincode, etc.)
 [dependencies]
-nulid = { version = "0.13.0", features = ["serde"] }
+nulid = { version = "0.14.0", features = ["serde"] }
 
 # With UUID interoperability
 [dependencies]
-nulid = { version = "0.13.0", features = ["uuid"] }
+nulid = { version = "0.14.0", features = ["uuid"] }
 
 # With derive macro for type-safe IDs
 [dependencies]
-nulid = { version = "0.13.0", features = ["derive"] }
-nulid_derive = "0.13.0"
+nulid = { version = "0.14.0", features = ["derive"] }
+nulid_derive = "0.14.0"
 
 # With convenient nulid!() macro
 [dependencies]
-nulid = { version = "0.13.0", features = ["macros"] }
+nulid = { version = "0.14.0", features = ["macros"] }
 
 # With both derive and macros
 [dependencies]
-nulid = { version = "0.13.0", features = ["derive", "macros"] }
-nulid_derive = "0.13.0"
+nulid = { version = "0.14.0", features = ["derive", "macros"] }
+nulid_derive = "0.14.0"
 
 # With SQLx PostgreSQL support
 [dependencies]
@@ -961,16 +961,16 @@ nulid_derive = "0.13.0"
 
 # With jiff Timestamp support
 [dependencies]
-nulid = { version = "0.13.0", features = ["jiff"] }
+nulid = { version = "0.14.0", features = ["jiff"] }
 
 # With WebAssembly support
 [dependencies]
-nulid = { version = "0.13.0", features = ["wasm"] }
+nulid = { version = "0.14.0", features = ["wasm"] }
 
 # All features
 [dependencies]
-nulid = { version = "0.13.0", features = ["derive", "macros", "serde", "uuid", "sqlx", "postgres-types", "rkyv", "jiff", "wasm"] }
-nulid_derive = "0.13.0"
+nulid = { version = "0.14.0", features = ["derive", "macros", "serde", "uuid", "sqlx", "postgres-types", "rkyv", "jiff", "wasm"] }
+nulid_derive = "0.14.0"
 ```
 <!-- x-release-please-end -->
 
