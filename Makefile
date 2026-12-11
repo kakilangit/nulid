@@ -175,17 +175,8 @@ publish-dry-run: ## Dry run of publishing to crates.io
 	cargo publish --dry-run --features $(UUID_FEATURES)
 
 .PHONY: publish
-publish: ## Publish all crates to crates.io (requires CARGO_REGISTRY_TOKEN)
-	@echo "Publishing nulid_derive..."
-	cd nulid_derive && cargo publish
-	@echo "Waiting for crates.io propagation..."
-	sleep 30
-	@echo "Publishing nulid_macros..."
-	cd nulid_macros && cargo publish
-	@echo "Waiting for crates.io propagation..."
-	sleep 30
-	@echo "Publishing nulid..."
-	cargo publish --features $(UUID_FEATURES)
+publish: ## Publish all crates to crates.io (retry-safe: skips versions already there)
+	@UUID_FEATURES="$(UUID_FEATURES)" ./scripts/publish.sh
 
 .PHONY: update-deps
 update-deps: ## Update dependencies
