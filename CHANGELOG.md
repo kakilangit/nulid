@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.14.0](https://github.com/kakilangit/nulid/compare/v0.13.0...v0.14.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **jiff:** move the jiff integration to 1.x ([#42](https://github.com/kakilangit/nulid/issues/42))
+
+### Features
+
+* **jiff:** move the jiff integration to 1.x ([#42](https://github.com/kakilangit/nulid/issues/42)) ([0d651a9](https://github.com/kakilangit/nulid/commit/0d651a938ad8145c77bcff72ee3561693b64b7b6))
+
 ## [0.13.0] - 2026-11-19
 
 ### Removed
