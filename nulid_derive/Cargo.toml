@@ -37,6 +37,7 @@ quote = "1.0"
 syn = { version = "2.0", features = ["full"] }
 
 [dev-dependencies]
+# Still 2.x: bincode 3.0 publishes no `serde` feature.
 bincode = { version = "2.0", features = ["serde"] }
 bytes = "1.11"
 nulid = { path = "..", features = ["derive", "serde", "uuid", "sqlx", "postgres-types", "jiff"] }

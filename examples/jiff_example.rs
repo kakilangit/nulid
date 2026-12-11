@@ -98,7 +98,7 @@ fn main() -> nulid::Result<()> {
     let ts2 = id2.jiff_timestamp()?;
 
     let diff = ts2 - ts1;
-    let diff_secs = diff.get_seconds();
+    let diff_secs = diff.as_secs();
 
     println!("First ID:  {} at {:?}", id1, ts1);
     println!("Second ID: {} at {:?}", id2, ts2);

@@ -63,7 +63,7 @@ jiff = ["dep:jiff", "nulid_derive?/jiff"]
 [dependencies]
 bytes = { version = "1.11", optional = true }
 getrandom = { version = "0.4", default-features = false, optional = true }
-jiff = { version = "0.2", optional = true, default-features = false }
+jiff = { version = "1.1", optional = true, default-features = false }
 nulid_derive = { workspace = true, optional = true }
 nulid_macros = { workspace = true, optional = true }
 postgres-types = { version = "0.2", optional = true }
@@ -81,13 +81,15 @@ web-time = { version = "1.1", optional = true }
 [build-dependencies]
 
 [dev-dependencies]
+# Still 2.x: bincode 3.0 publishes no `serde` feature, so the serde
+# round-trip this dev-dependency exists for has no 3.x equivalent yet.
 bincode = { version = "2.0", features = ["serde"] }
 criterion = "0.8"
 rmp-serde = "1.3"
 serde_json = "1.0"
 sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "postgres", "sqlite", "mysql", "macros"] }
 tokio = { version = "1.48", features = ["full"] }
-toml = "0.9"
+toml = "1.2"
 
 [[example]]
 name = "basic"
